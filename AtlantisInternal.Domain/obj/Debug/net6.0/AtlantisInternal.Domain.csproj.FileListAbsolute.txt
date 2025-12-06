@@ -1,0 +1,24 @@
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\bin\Debug\net6.0\AtlantisInternal.Domain.deps.json
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\bin\Debug\net6.0\AtlantisInternal.Domain.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\bin\Debug\net6.0\AtlantisInternal.Domain.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.csproj.AssemblyReference.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.AssemblyInfoInputs.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.AssemblyInfo.cs
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.csproj.CoreCompileInputs.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\refint\AtlantisInternal.Domain.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\ref\AtlantisInternal.Domain.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\bin\Debug\net6.0\AtlantisInternal.Domain.deps.json
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\bin\Debug\net6.0\AtlantisInternal.Domain.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\bin\Debug\net6.0\AtlantisInternal.Domain.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.csproj.AssemblyReference.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.AssemblyInfoInputs.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.AssemblyInfo.cs
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.csproj.CoreCompileInputs.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\refint\AtlantisInternal.Domain.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\AtlantisInternal.Domain.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Domain\obj\Debug\net6.0\ref\AtlantisInternal.Domain.dll

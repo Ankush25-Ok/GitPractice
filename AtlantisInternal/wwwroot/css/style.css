@@ -1,0 +1,576 @@
+/* common css start*/
+@font-face {
+    font-family: "FuturaPTMedium";
+    src: url("../font/FuturaPTMedium.otf?v=4.4.0");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    padding: 0px;
+    margin: 0px;
+    background-color: #efefef;
+    font-family: 'Expletus Sans', cursive;
+    letter-spacing: 0.5px;
+}
+/*html, body
+                        {
+                            height: 100%;
+                        }*/
+.btn-theme {
+    color: #fff;
+    background-color: #2b3e4e;
+    border-color: #2b3e4e;
+    border-radius: 25px;
+    min-width: 140px;
+    border: 2px solid red;
+}
+
+    .btn-theme:hover {
+        color: #fff;
+        background-color: #1a2c3c;
+    }
+
+.logo-image {
+    max-width: 230px;
+}
+
+.wraper-inner {
+    background-color: #efefef;
+    margin-top: 93px;
+}
+
+.top-notification-bar {
+    background-color: #ff0505;
+}
+
+.page-title-container {
+    background-color: #304c63 !important;
+    padding: 10px 15px 10px 15px;
+}
+
+.bg-dark {
+    background-color: #2b3e4e !important;
+}
+
+.form-cstm label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 0px;
+    color: #2b3e4e;
+}
+
+.form-cstm .form-group {
+    margin-bottom: 10px;
+}
+
+.page-title {
+    color: #333;
+    font-size: 20px;
+}
+
+.wraper-main-detail {
+    padding: 72px 0px 15px 0px;
+    background-color: #4e4e4e;
+    height: 100%;
+}
+/* common css start*/
+/* login box css start */
+
+.wraper-login-inner {
+    background-repeat: repeat;
+    background-size: 12%;
+    background-color: #272727;
+    height: 100%;
+    width: 100%;
+    padding: 100px;
+    position: absolute;
+}
+
+.btntheme {
+    background-color: #ff0505;
+    color: #fff;
+    padding: 7px 30px;
+    min-width: 130px;
+    border-radius: 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    border: 1px solid #ff0505;
+}
+
+    .btntheme:hover, .btntheme:active, .btntheme:focus {
+        border-color: #333;
+        color: #fff;
+        outline: 0px;
+    }
+
+.login-box {
+    width: 100%;
+    padding: 0px 15px;
+    height: 100%;
+    border: 1px solid #d7d7d7;
+    box-shadow: none;
+    background-repeat: no-repeat;
+    opacity: backround-image 0.2;
+    background-size: cover;
+    position: absolute;
+    background-color: #fff;
+    border-radius: 0px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    -webkit-transform: translate(-50%, -50%);
+    -moz-transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    -o-transform: translate(-50%, -50%);
+}
+
+.LeftRedCol {
+    background-color: #0a0a0a;
+}
+
+.LeftRedCol-inner {
+    position: absolute;
+    text-align: center;
+    left: 50%;
+    width: 70%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.login-box-logo {
+    margin-bottom: 25px;
+}
+
+.login-form .form-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+    .login-form .form-group:last-child {
+        margin-bottom: 0px;
+    }
+
+.form-control {
+    height: 32px;
+    font-size: 14px;
+    background-color: #304c63;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    content: ">";
+}
+
+.breadcrumb-item, .breadcrumb-item a {
+    color: #bbbbbb;
+}
+
+.navigation-main {
+    box-shadow: 2px 2px 10px #bbb;
+}
+
+.breadcrumb-item.active {
+    color: #fff;
+}
+
+::-webkit-input-placeholder { /* Chrome/Opera/Safari */
+    color: #bfbcbc !important;
+}
+
+::-moz-placeholder { /* Firefox 19+ */
+    color: #bfbcbc !important;
+}
+
+:-ms-input-placeholder { /* IE 10+ */
+    color: #bfbcbc !important;
+}
+
+:-moz-placeholder { /* Firefox 18- */
+    color: #bfbcbc !important;
+}
+
+.login-form .form-group .form-control {
+    min-height: 42px;
+    border: 1px solid #828282;
+    border-radius: 5px;
+    padding-left: 50px;
+    background-color: #f8f8f8;
+}
+
+    .login-form .form-group .form-control::-webkit-input-placeholder {
+        color: rgb(167, 167, 167);
+    }
+
+    .login-form .form-group .form-control::-moz-placeholder {
+        color: rgb(167, 167, 167);
+    }
+
+    .login-form .form-group .form-control:-ms-input-placeholder {
+        color: rgb(167, 167, 167);
+    }
+
+    .login-form .form-group .form-control:-moz-placeholder {
+        color: rgb(167, 167, 167);
+    }
+
+.login-form .form-group .fa {
+    position: absolute;
+    min-height: 42px;
+    left: 0px;
+    top: 0px;
+    width: 42px;
+    color: #fff;
+    background-color: #000;
+    text-align: center;
+    line-height: 40px;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    font-size: 20px;
+    border: 1px solid #828282;
+}
+
+.login-box-logo {
+    text-align: center;
+    padding: 5px;
+    padding-bottom: 10px;
+}
+
+    .login-box-logo img {
+        max-width: 150px;
+    }
+
+.LeftRedCol-title {
+    font-size: 50px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+.login-btn {
+    border: 2px solid #fff;
+    color: #fff;
+    min-width: 130px;
+    border-radius: 25px;
+    margin-top: 20px;
+    text-transform: uppercase;
+    line-height: 23px;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background-color: #000;
+}
+
+.RightWhiteCol {
+    height: 100%;
+}
+
+.RightWhiteCol-inner {
+    position: absolute;
+    left: 50%;
+    width: 40%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.RightWhiteCol-title {
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.LeftRedCol-text {
+    margin-top: 20px;
+    color: #fff;
+}
+
+.forgot-pswrd-lnk {
+    font-size: 13px;
+    line-height: 13px;
+}
+/* login box css end */
+/* navbar top css start */
+.top-strip .dropdown-toggle::after {
+    display: none;
+}
+
+.top-corner-menu {
+    list-style-type: none;
+    padding: 5px 0px;
+    margin-bottom: 0px;
+}
+
+    .top-corner-menu li {
+        display: inline-block;
+        padding: 0px 5px;
+    }
+
+.top-strip .dropdown-toggle {
+    position: relative;
+    color: #fff;
+}
+
+    .top-strip .dropdown-toggle .fa {
+        color: #fff;
+    }
+
+.badge-top {
+    position: absolute;
+    border-radius: 50%;
+    font-size: 12px;
+    height: 20px;
+    width: 20px;
+    text-align: center;
+    line-height: 20px;
+    top: -10px;
+    right: -15px;
+}
+
+ul.breadcrumbs {
+    margin: 25px 0px 0px;
+    padding: 0px;
+    font-size: 0px;
+    line-height: 0px;
+    display: inline-block;
+    *display: inline;
+    zoom: 1;
+    vertical-align: top;
+    height: 30px;
+}
+
+    ul.breadcrumbs li {
+        position: relative;
+        margin: 0px 0px;
+        padding: 0px;
+        list-style: none;
+        list-style-image: none;
+        display: inline-block;
+        *display: inline;
+        zoom: 1;
+        vertical-align: top;
+        border-left: 1px solid #ccc;
+        transition: 0.3s ease;
+    }
+
+        ul.breadcrumbs li:hover:before {
+            border-left: 10px solid #1b2935;
+        }
+
+        ul.breadcrumbs li:hover a {
+            color: #fff;
+            background: #1b2935;
+        }
+
+        ul.breadcrumbs li:before {
+            content: "";
+            position: absolute;
+            right: -9px;
+            top: 0px;
+            z-index: 20;
+            border-left: 10px solid #fff;
+            border-top: 16px solid transparent;
+            border-bottom: 16px solid transparent;
+            transition: 0.3s ease;
+        }
+
+        ul.breadcrumbs li:after {
+            content: "";
+            position: absolute;
+            right: -10px;
+            top: 0px;
+            z-index: 10;
+            border-left: 10px solid #ccc;
+            border-top: 16px solid transparent;
+            border-bottom: 16px solid transparent;
+        }
+
+        ul.breadcrumbs li.active a {
+            color: #fff;
+            background: #1b2935;
+        }
+
+        ul.breadcrumbs li.first {
+            border-left: none;
+        }
+
+            ul.breadcrumbs li.first a {
+                font-size: 18px;
+                padding-left: 20px;
+                border-radius: 5px 0px 0px 5px;
+            }
+
+        ul.breadcrumbs li.last:before {
+            display: none;
+        }
+
+        ul.breadcrumbs li.last:after {
+            display: none;
+        }
+
+        ul.breadcrumbs li.last a {
+            padding-right: 20px;
+            border-radius: 0px 40px 40px 0px;
+        }
+
+        ul.breadcrumbs li a {
+            display: block;
+            font-size: 12px;
+            line-height: 30px;
+            color: #757575;
+            padding: 0px 15px 0px 25px;
+            text-decoration: none;
+            background: #fff;
+            border: 1px solid #ddd;
+            white-space: nowrap;
+            overflow: hidden;
+            transition: 0.3s ease;
+        }
+
+.message-dropdown {
+    width: 300px;
+    padding: 0px;
+}
+
+.message-item {
+    border-bottom: 1px solid #ddd;
+    padding: 10px;
+    display: block;
+}
+
+    .message-item:hover {
+        background-color: #efefef;
+    }
+
+.message-title {
+    display: block;
+    color: #0056b3 !important;
+    text-decoration: none !important;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.message-text {
+    font-size: 12px;
+    line-height: 15px;
+    display: block;
+    text-align: left;
+}
+
+.message-time {
+    display: block;
+    font-size: 11px;
+    margin-top: 5px;
+    font-weight: 600;
+    color: #ff5e00;
+}
+
+    .message-time .fa {
+        font-size: 15px;
+        margin-right: 3px;
+    }
+
+.message-item-last {
+    text-align: center;
+}
+
+    .message-item-last a {
+        color: #2b3e4e;
+        font-weight: bold;
+        font-size: 15px;
+        letter-spacing: 0px;
+    }
+
+body {
+    background-color: #ddd;
+}
+
+.banner {
+    background-image: url('../images/banner.jpg');
+    height: 200px;
+    background-size: cover;
+    background-size: 100%;
+    padding: 1% 2%;
+}
+
+.wraper {
+    background-color: #fff;
+    box-shadow: 0px 0px 5px #999;
+    margin: 0px 2%;
+    min-height: 500px;
+    margin-top: -80px;
+    padding: 15px 0px;
+}
+
+.card-header {
+    padding: 10px;
+}
+
+.softLogo img {
+    max-width: 32px;
+}
+
+.softName {
+    font-size: 21px;
+    font-weight: bold;
+    margin-left: 15px;
+    color: #6e80b9;
+}
+
+.softVersion {
+    font-size: 20px;
+    color: #5f8cb3;
+    margin-left: 10px;
+    font-weight: bold;
+}
+
+.pdfLogo {
+    font-size: 25px;
+    margin-left: 10px;
+    cursor: pointer;
+}
+
+.softDtl {
+    padding-left: 4%;
+    font-size: 12px;
+    margin-bottom: 0px;
+}
+
+.btn-dflt {
+    background-color: #000 !important;
+    border-radius: 0px;
+    color: #fff;
+    font-size: 20px;
+    border-radius: 3px;
+}
+
+    .btn-dflt:hover {
+        color: #fff;
+        background-color: coral;
+    }
+
+.navbar {
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+
+    .navbar .nav-item .nav-link {
+        color: #fff;
+    }
+
+.navbar-brand img {
+    max-width: 30px;
+}
+
+.softList .card {
+    margin-bottom: 10px;
+}
+
+.card-body {
+    font-size: 12px;
+}
+
+.colps-btn {
+    cursor: pointer;
+}

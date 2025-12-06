@@ -1,0 +1,389 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\wwwroot\\js\\contentdetails\\contentdetails.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\wwwroot\\js\\contentdetails\\contentdetails.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\controllers\\contentdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\controllers\\contentdetailcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\views\\contentdetail\\contentdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\views\\contentdetail\\contentdetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14980661-AAE7-4596-9EF7-1908C93ED52B}|AtlantisInternal.Domain\\AtlantisInternal.Domain.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.domain\\models\\contentdetail\\contectdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14980661-AAE7-4596-9EF7-1908C93ED52B}|AtlantisInternal.Domain\\AtlantisInternal.Domain.csproj|solutionrelative:atlantisinternal.domain\\models\\contentdetail\\contectdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F11318DD-BBEF-4674-9204-223ABFBB9A05}|AtlantisInternal.Infrastructure.Data\\AtlantisInternal.Infrastructure.Data.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.infrastructure.data\\repositories\\contectdetail\\contentdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F11318DD-BBEF-4674-9204-223ABFBB9A05}|AtlantisInternal.Infrastructure.Data\\AtlantisInternal.Infrastructure.Data.csproj|solutionrelative:atlantisinternal.infrastructure.data\\repositories\\contectdetail\\contentdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.application.core\\services\\contentdetail\\contentdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|solutionrelative:atlantisinternal.application.core\\services\\contentdetail\\contentdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.application.core\\interfaces\\contentdetail\\icontentdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|solutionrelative:atlantisinternal.application.core\\interfaces\\contentdetail\\icontentdetailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14980661-AAE7-4596-9EF7-1908C93ED52B}|AtlantisInternal.Domain\\AtlantisInternal.Domain.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.domain\\interfaces\\contentdetail\\icontentdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14980661-AAE7-4596-9EF7-1908C93ED52B}|AtlantisInternal.Domain\\AtlantisInternal.Domain.csproj|solutionrelative:atlantisinternal.domain\\interfaces\\contentdetail\\icontentdetailrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14980661-AAE7-4596-9EF7-1908C93ED52B}|AtlantisInternal.Domain\\AtlantisInternal.Domain.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.domain\\helper\\storedprocedures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14980661-AAE7-4596-9EF7-1908C93ED52B}|AtlantisInternal.Domain\\AtlantisInternal.Domain.csproj|solutionrelative:atlantisinternal.domain\\helper\\storedprocedures.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E2E23D25-2987-4D37-A4E5-A4ADA5E6F494}|AtlantisInternal.Infrastructure.loc\\AtlantisInternal.Infrastructure.loc.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.infrastructure.loc\\container.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E2E23D25-2987-4D37-A4E5-A4ADA5E6F494}|AtlantisInternal.Infrastructure.loc\\AtlantisInternal.Infrastructure.loc.csproj|solutionrelative:atlantisinternal.infrastructure.loc\\container.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\controllers\\basecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.application.core\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|solutionrelative:atlantisinternal.application.core\\baseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.application.core\\services\\login\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|solutionrelative:atlantisinternal.application.core\\services\\login\\loginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F11318DD-BBEF-4674-9204-223ABFBB9A05}|AtlantisInternal.Infrastructure.Data\\AtlantisInternal.Infrastructure.Data.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.infrastructure.data\\repositories\\login\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F11318DD-BBEF-4674-9204-223ABFBB9A05}|AtlantisInternal.Infrastructure.Data\\AtlantisInternal.Infrastructure.Data.csproj|solutionrelative:atlantisinternal.infrastructure.data\\repositories\\login\\loginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14980661-AAE7-4596-9EF7-1908C93ED52B}|AtlantisInternal.Domain\\AtlantisInternal.Domain.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.domain\\interfaces\\login\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14980661-AAE7-4596-9EF7-1908C93ED52B}|AtlantisInternal.Domain\\AtlantisInternal.Domain.csproj|solutionrelative:atlantisinternal.domain\\interfaces\\login\\iloginrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\views\\login\\testingpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\views\\login\\testingpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C45E2DC1-4CBD-4399-9AE4-52E8B46AD32A}|AtlantisInternal\\AtlantisInternal.csproj|solutionrelative:atlantisinternal\\startup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|d:\\atlantisinternal_project\\atlantisinternal\\atlantisinternal\\atlantisinternal.application.core\\interfaces\\login\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BAA0EAC-B851-4875-9B65-18EC1FF1E121}|AtlantisInternal.Application.Core\\AtlantisInternal.Application.Core.csproj|solutionrelative:atlantisinternal.application.core\\interfaces\\login\\iloginservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContentDetailController.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Controllers\\ContentDetailController.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal\\Controllers\\ContentDetailController.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Controllers\\ContentDetailController.cs",
+              "RelativeToolTip": "AtlantisInternal\\Controllers\\ContentDetailController.cs",
+              "ViewState": "AQIAAA8AAADA+f///78uwCQAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ContentDetailRepository.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Infrastructure.Data\\Repositories\\ContectDetail\\ContentDetailRepository.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Infrastructure.Data\\Repositories\\ContectDetail\\ContentDetailRepository.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Infrastructure.Data\\Repositories\\ContectDetail\\ContentDetailRepository.cs",
+              "RelativeToolTip": "AtlantisInternal.Infrastructure.Data\\Repositories\\ContectDetail\\ContentDetailRepository.cs",
+              "ViewState": "AQIAACsAAADg/f///383wCwAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContentDetails.js",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\wwwroot\\js\\ContentDetails\\ContentDetails.js",
+              "RelativeDocumentMoniker": "AtlantisInternal\\wwwroot\\js\\ContentDetails\\ContentDetails.js",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\wwwroot\\js\\ContentDetails\\ContentDetails.js",
+              "RelativeToolTip": "AtlantisInternal\\wwwroot\\js\\ContentDetails\\ContentDetails.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-12-06T06:49:02.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContentDetail.cshtml",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Views\\ContentDetail\\ContentDetail.cshtml",
+              "RelativeDocumentMoniker": "AtlantisInternal\\Views\\ContentDetail\\ContentDetail.cshtml",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Views\\ContentDetail\\ContentDetail.cshtml",
+              "RelativeToolTip": "AtlantisInternal\\Views\\ContentDetail\\ContentDetail.cshtml",
+              "ViewState": "AQIAABgAAABA/////z8wwCYAAAASAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T06:49:02.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IContentDetailRepository.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Domain\\Interfaces\\ContentDetail\\IContentDetailRepository.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Domain\\Interfaces\\ContentDetail\\IContentDetailRepository.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Domain\\Interfaces\\ContentDetail\\IContentDetailRepository.cs",
+              "RelativeToolTip": "AtlantisInternal.Domain\\Interfaces\\ContentDetail\\IContentDetailRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAAuAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "AtlantisInternal\\Controllers\\LoginController.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAABRwD4AAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.959Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "AtlantisInternal\\Views\\Login\\Login.cshtml",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "AtlantisInternal\\Views\\Login\\Login.cshtml",
+              "ViewState": "AQIAABoAAAAAZWZmZmYkwCkAAAA5AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T06:49:02.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ContectDetails.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Domain\\Models\\ContentDetail\\ContectDetails.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Domain\\Models\\ContentDetail\\ContectDetails.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Domain\\Models\\ContentDetail\\ContectDetails.cs",
+              "RelativeToolTip": "AtlantisInternal.Domain\\Models\\ContentDetail\\ContectDetails.cs",
+              "ViewState": "AQIAAAQAAAAAZmZmZmYGwBQAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.963Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "AtlantisInternal\\wwwroot\\css\\style.css",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "AtlantisInternal\\wwwroot\\css\\style.css",
+              "ViewState": "AQIAANEBAAAAAAAAAIBJwOYBAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-06T06:49:02.966Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ContentDetailService.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\Services\\ContentDetail\\ContentDetailService.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Application.Core\\Services\\ContentDetail\\ContentDetailService.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\Services\\ContentDetail\\ContentDetailService.cs",
+              "RelativeToolTip": "AtlantisInternal.Application.Core\\Services\\ContentDetail\\ContentDetailService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBYAAAAzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IContentDetailService.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\Interfaces\\ContentDetail\\IContentDetailService.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Application.Core\\Interfaces\\ContentDetail\\IContentDetailService.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\Interfaces\\ContentDetail\\IContentDetailService.cs",
+              "RelativeToolTip": "AtlantisInternal.Application.Core\\Interfaces\\ContentDetail\\IContentDetailService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwAsAAAA1AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StoredProcedures.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Domain\\Helper\\StoredProcedures.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Domain\\Helper\\StoredProcedures.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Domain\\Helper\\StoredProcedures.cs",
+              "RelativeToolTip": "AtlantisInternal.Domain\\Helper\\StoredProcedures.cs",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAawA4AAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\appsettings.json",
+              "RelativeDocumentMoniker": "AtlantisInternal\\appsettings.json",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\appsettings.json",
+              "RelativeToolTip": "AtlantisInternal\\appsettings.json",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-06T06:49:02.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Container.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Infrastructure.loc\\Container.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Infrastructure.loc\\Container.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Infrastructure.loc\\Container.cs",
+              "RelativeToolTip": "AtlantisInternal.Infrastructure.loc\\Container.cs",
+              "ViewState": "AQIAAAEAAADo/////79dwCQAAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BaseController.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Controllers\\BaseController.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal\\Controllers\\BaseController.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Controllers\\BaseController.cs",
+              "RelativeToolTip": "AtlantisInternal\\Controllers\\BaseController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwBIAAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "BaseService.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\BaseService.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Application.Core\\BaseService.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\BaseService.cs",
+              "RelativeToolTip": "AtlantisInternal.Application.Core\\BaseService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAABHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginRepository.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Infrastructure.Data\\Repositories\\Login\\LoginRepository.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Infrastructure.Data\\Repositories\\Login\\LoginRepository.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Infrastructure.Data\\Repositories\\Login\\LoginRepository.cs",
+              "RelativeToolTip": "AtlantisInternal.Infrastructure.Data\\Repositories\\Login\\LoginRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAABkAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "LoginService.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\Services\\Login\\LoginService.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Application.Core\\Services\\Login\\LoginService.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\Services\\Login\\LoginService.cs",
+              "RelativeToolTip": "AtlantisInternal.Application.Core\\Services\\Login\\LoginService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ILoginRepository.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Domain\\Interfaces\\Login\\ILoginRepository.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Domain\\Interfaces\\Login\\ILoginRepository.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Domain\\Interfaces\\Login\\ILoginRepository.cs",
+              "RelativeToolTip": "AtlantisInternal.Domain\\Interfaces\\Login\\ILoginRepository.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:02.998Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "testingpage.cshtml",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Views\\Login\\testingpage.cshtml",
+              "RelativeDocumentMoniker": "AtlantisInternal\\Views\\Login\\testingpage.cshtml",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Views\\Login\\testingpage.cshtml",
+              "RelativeToolTip": "AtlantisInternal\\Views\\Login\\testingpage.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-06T06:49:03.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ILoginService.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\Interfaces\\Login\\ILoginService.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal.Application.Core\\Interfaces\\Login\\ILoginService.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal.Application.Core\\Interfaces\\Login\\ILoginService.cs",
+              "RelativeToolTip": "AtlantisInternal.Application.Core\\Interfaces\\Login\\ILoginService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAqwA8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:03.004Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Startup.cs",
+              "DocumentMoniker": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Startup.cs",
+              "RelativeDocumentMoniker": "AtlantisInternal\\Startup.cs",
+              "ToolTip": "D:\\AtlantisInternal_Project\\AtlantisInternal\\AtlantisInternal\\AtlantisInternal\\Startup.cs",
+              "RelativeToolTip": "AtlantisInternal\\Startup.cs",
+              "ViewState": "AQIAABwAAAAALDMzMzMDwDQAAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T06:49:03.007Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

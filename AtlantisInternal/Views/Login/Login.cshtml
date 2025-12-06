@@ -1,0 +1,78 @@
+﻿@{
+    Layout = null;
+}
+<!doctype html>
+<html lang="en">
+
+<head>
+    <title>Login</title>
+    <!-- Required meta tags -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <!-- Bootstrap CSS -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Expletus+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <link href="~/css/style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="wraper-main">
+        <div class="wraper-login-inner">
+            <div class="login-box">
+                <div class="row h-100">
+                    <div class="col-5 LeftRedCol">
+                        <div class="LeftRedCol-inner">
+                            <div class="login-box-logo">
+                                <a href="javascript:void()">
+                                    <img src="~/images/atlantis-logo-white.png" />
+                                </a>
+                            </div>
+                            <h1 class="LeftRedCol-title">Welcome</h1>
+                            <p class="LeftRedCol-text">To Connected with us Please Login with your personal info</p>
+                            <a href="signup.html" class="btn login-btn">sign up</a>
+                        </div>
+                    </div>
+                    <div class="col-7 RightWhiteCol">
+                        <div class="RightWhiteCol-inner">
+                            @using (Html.BeginForm("Login", "Login", FormMethod.Post, new { id = "frmUser", @class = "login-form" }))
+                            {
+                                <form class="login-form">
+                                    <div class="text-center">
+                                        <h2 class="RightWhiteCol-title">Sign In</h2>
+                                    </div>
+                                    <div class="form-group">
+                                        @*<input type="text" id="UserName" class="form-control" placeholder="Username" required>*@
+                                        @Html.TextBox("UserName", null, new { @class = "form-control", placeholder = "UserName/Email", type = "text", @required = "true" })
+                                        <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="form-group mb-1">
+                                        @* <input type="password" id="Password" class="form-control" placeholder="Password" required>*@
+                                        @Html.TextBox("Password", null, new { @class = "form-control", placeholder = "Password", type = "password", @required = "true" })
+                                        <i class="fa fa-unlock" aria-hidden="true"></i>
+                                    </div>
+                                    <div class="form-group text-right">
+                                        <span class="text-danger" id="spanMessage">@ViewBag.ReturnMessage</span>
+                                        <a class="forgot-pswrd-lnk" href="~/Account/ChangePassword">Forgot your password ?</a>
+                                    </div>
+                                    <div class="text-center mt-4"><button id="submit" class="btn login-btn">sign in</button></div>
+                                </form>
+                            }
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.7/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/js/bootstrap.min.js" integrity="sha384-JjSmVgyd0p3pXB1rRibZUAYoIIy6OrQ6VrjIEaFf/nJGzIxFDsf4x0xIM+B07jRM" crossorigin="anonymous"></script>
+    <script src="~/js/login/login.js"></script>
+</body>
+
+</html>

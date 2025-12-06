@@ -1,0 +1,38 @@
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.loc.deps.json
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.loc.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.loc.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Application.Core.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Domain.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.Data.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Application.Core.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.Data.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Domain.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.csproj.AssemblyReference.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.GeneratedMSBuildEditorConfig.editorconfig
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.AssemblyInfoInputs.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.AssemblyInfo.cs
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.csproj.CoreCompileInputs.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.csproj.CopyComplete
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\refint\AtlantisInternal.Infrastructure.loc.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\ref\AtlantisInternal.Infrastructure.loc.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.loc.deps.json
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.loc.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.loc.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Application.Core.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Domain.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.Data.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Application.Core.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Infrastructure.Data.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\bin\Debug\net6.0\AtlantisInternal.Domain.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.csproj.AssemblyReference.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.AssemblyInfoInputs.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.AssemblyInfo.cs
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.csproj.CoreCompileInputs.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.csproj.CopyComplete
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\refint\AtlantisInternal.Infrastructure.loc.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\AtlantisInternal.Infrastructure.loc.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Infrastructure.loc\obj\Debug\net6.0\ref\AtlantisInternal.Infrastructure.loc.dll

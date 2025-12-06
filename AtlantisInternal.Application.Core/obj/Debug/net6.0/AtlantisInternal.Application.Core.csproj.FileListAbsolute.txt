@@ -1,0 +1,30 @@
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Application.Core.deps.json
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Application.Core.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Application.Core.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Domain.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Domain.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.csproj.AssemblyReference.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.AssemblyInfoInputs.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.AssemblyInfo.cs
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.csproj.CoreCompileInputs.cache
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.csproj.CopyComplete
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\refint\AtlantisInternal.Application.Core.dll
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.pdb
+E:\Demo\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\ref\AtlantisInternal.Application.Core.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Application.Core.deps.json
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Application.Core.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Application.Core.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Domain.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\bin\Debug\net6.0\AtlantisInternal.Domain.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.csproj.AssemblyReference.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.AssemblyInfoInputs.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.AssemblyInfo.cs
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.csproj.CoreCompileInputs.cache
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.csproj.CopyComplete
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\refint\AtlantisInternal.Application.Core.dll
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\AtlantisInternal.Application.Core.pdb
+E:\Ankush pal\AtlantisInternal_Project\AtlantisInternal\AtlantisInternal\AtlantisInternal.Application.Core\obj\Debug\net6.0\ref\AtlantisInternal.Application.Core.dll
